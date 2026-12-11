@@ -77,3 +77,21 @@ a:hover {
 .list-inline i {
     font-size: 35px;
 }
+
+.list-inline {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.list-inline a {
+    font-size: 35px;
+    color: #14213d;
+    transition: 0.3s;
+}
+
+.list-inline a:hover {
+    color: #c9a227;
+}
